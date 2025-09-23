@@ -35,9 +35,9 @@ while (True):
 
         elif (operation == '*'):
                 try: 
-                    if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0):
+                    if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0 and firstNumber is not 1):
                         print(firstNumber, " * ", secondNumber, " = ", firstNumber << (secondNumber // 2 - 1))
-                        firstNumber <<= secondNumber // 2 - 1
+                        firstNumber <<= secondNumber // 2 - 1 
 
                 except:
                     print(firstNumber, " * ", secondNumber, " = ", firstNumber * secondNumber)
@@ -47,8 +47,8 @@ while (True):
         elif (operation == '/'):
                 if(secondNumber != 0):
                     try: 
-                        if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0):
-                            print(firstNumber, " / ", secondNumber, " = ", firstNumber >> secondNumber // 2)
+                        if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0 and firstNumber & (firstNumber - 1) == 0):
+                            print(firstNumber, " / ", secondNumber, " = ", firstNumber >> secondNumber / 2)
                             firstNumber >>= secondNumber // 2
 
                     except:
@@ -62,7 +62,7 @@ while (True):
         elif (operation == "//"):
                 if(secondNumber != 0):
                     try: 
-                        if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0):
+                        if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0 and firstNumber & (firstNumber - 1) == 0):
                             print(firstNumber, " // ", secondNumber, " = ", firstNumber >> secondNumber // 2)
                             firstNumber >>= secondNumber // 2
 

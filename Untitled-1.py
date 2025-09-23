@@ -70,16 +70,10 @@ while True:
         print("Пахнет враньём. Давай по новой")
 """
 
-firstNumber = 2
-secondNumber = 8
+x = 1
+y = 2
 
-print(firstNumber ** secondNumber)
+print(x, y)
 
-if (secondNumber & (secondNumber - 1) == 0 and secondNumber is not 0 and firstNumber is 2):
-    firstNumber <<= secondNumber - 1
-
-
-
-print(firstNumber)
-
+print(x/y)
 
